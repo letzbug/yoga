@@ -1,1 +1,120 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yoga & Bien-être – en solo ou en duo</title>
+
+<style>
+:root {
+  --bg-overlay: rgba(7, 27, 58, 0.55);
+  --text-main: #ffffff;
+  --text-soft: #c7d9f2;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text-main);
+  background: transparent;
+}
+
+/* Fullscreen Background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+    url("yoga.png") center / cover no-repeat;
+}
+
+/* Hero */
+.hero {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(2rem, 4vh, 4.5rem) 1.5rem;
+}
+
+/* Content */
+.hero-content {
+  max-width: 1100px;
+  text-align: center;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 5.5vw, 4.3rem);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.hero p {
+  font-size: clamp(1.4rem, 2.3vw, 1.85rem);
+  line-height: 1.85;
+  color: var(--text-soft);
+}
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="hero-content">
+
+    <h1>
+      Yoga & Bien-être – en solo ou en duo
+    </h1>
+
+    <p>
+Cet atelier propose un moment de bien-être accessible à tous, que ce soit en couple (futurs parents dès le 6ᵉ mois) 
+ou en solo. Inspiré de la méthode De Gasquet, il combine postures adaptées, respiration et relaxation pour soulager 
+les tensions, renforcer le corps et favoriser la connexion – avec soi-même ou avec son/sa partenaire. Les séances,
+incluant Hatha ou Vinyasa yoga, permettent de se détendre, de gagner en énergie et d’améliorer la conscience corporelle 
+dans une ambiance bienveillante.
+</p>
+
+<p style="margin-top:30px;">
+  <h1>
+      Yoga & Wohlbefinden – allein oder zu zweit
+    </h1>
+  
+   <p>
+Dieser Workshop bietet eine wohltuende Auszeit – allein oder als Paar (für werdende Eltern ab dem 6. Monat). Basierend 
+auf der De-Gasquet-Methode verbindet er angepasste Körperhaltungen, Atmung und Entspannung, um Verspannungen zu lösen, 
+den Körper zu stärken und die Verbindung zu sich selbst oder zum Partner zu fördern. Mit Elementen aus Hatha- und 
+Vinyasa-Yoga sorgt der Kurs für mehr Energie, Beweglichkeit und inneres Gleichgewicht in einer entspannten Atmosphäre.
+</p>
+
+  </div>
+</section>
+
+</body>
+</html>
 
